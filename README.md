@@ -68,7 +68,7 @@ I'm motivated to grow as a developer and always open to new challenges, opportun
   <strong>Technologies:</strong> PHP, SQL, MySQL, Kotlin, JavaScript, HTML, CSS,
   Retrofit, REST API, OneSignal, Firebase.
 </p>
-      <a href="(https://github.com/ggabrielaat/TeamTracker)">View project →</a>
+       <a href="https://github.com/ggabrielaat/TeamTracker">View project →</a>
     </td>
     <td width="50%">
       <h3>CUPA Project</h3>
